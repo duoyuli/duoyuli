@@ -218,12 +218,11 @@ def render(mode, stats):
         'font-family="Consolas, Menlo, monospace" font-size="13px">',
         f'<rect x="0.5" y="0.5" width="869" height="519" rx="10" fill="{p["bg"]}" stroke="{p["border"]}"/>',
     ]
-    # 110 columns at 6 units per glyph and 66 rows at 10 units keep the portrait square.
     with open(os.path.join(DIR, "avatar.txt"), encoding="ascii") as avatar:
         rows = avatar.read().splitlines()
-    out.append(f'<g transform="translate(20 95) scale(0.5)" font-size="10" font-weight="bold" fill="{p["art"]}" xml:space="preserve">')
+    out.append(f'<g transform="translate(20 80) scale(1.2)" font-size="10" font-weight="bold" fill="{p["art"]}" xml:space="preserve">')
     for i, row in enumerate(rows):
-        out.append(f'<text x="0" y="{9 + i * 10}" textLength="660" lengthAdjust="spacingAndGlyphs">{html.escape(row.ljust(110))}</text>')
+        out.append(f'<text x="0" y="{9 + i * 10}" textLength="276" lengthAdjust="spacingAndGlyphs">{html.escape(row.ljust(46))}</text>')
     out.append("</g>")
     for i, segs in enumerate(info_lines(stats)):
         if not segs:
