@@ -37,8 +37,8 @@
 <text x="370" y="105" xml:space="preserve"><tspan fill="#ffa657">Uptime: </tspan><tspan fill="#484f58">........................... </tspan><tspan fill="#c9d1d9">10 years, 9 months, 3 days</tspan></text>
 <text x="370" y="126" xml:space="preserve"><tspan fill="#ffa657">Host: </tspan><tspan fill="#484f58">.......................................... </tspan><tspan fill="#c9d1d9">Apple Silicon</tspan></text>
 <text x="370" y="147" xml:space="preserve"><tspan fill="#ffa657">Kernel: </tspan><tspan fill="#484f58">.................................... </tspan><tspan fill="#c9d1d9">Software Engineer</tspan></text>
-<text x="370" y="168" xml:space="preserve"><tspan fill="#ffa657">IDE: </tspan><tspan fill="#484f58">.................... </tspan><tspan fill="#c9d1d9">Claude Code, Codex, Zed, IDEA, CLion</tspan></text>
-<text x="370" y="210" xml:space="preserve"><tspan fill="#ffa657">Languages.Programming: </tspan><tspan fill="#484f58">.... </tspan><tspan fill="#c9d1d9">Java, Rust, Go, TypeScript, Python</tspan></text>
+<text x="370" y="168" xml:space="preserve"><tspan fill="#ffa657">IDE: </tspan><tspan fill="#484f58">........................... </tspan><tspan fill="#c9d1d9">Claude Code, Codex, Zed, IDEA</tspan></text>
+<text x="370" y="210" xml:space="preserve"><tspan fill="#ffa657">Languages.Programming: </tspan><tspan fill="#484f58">........ </tspan><tspan fill="#c9d1d9">Java, Rust, Python, TypeScript</tspan></text>
 <text x="370" y="231" xml:space="preserve"><tspan fill="#ffa657">Languages.Real: </tspan><tspan fill="#484f58">.......... </tspan><tspan fill="#c9d1d9">Chinese (Primary), English (Little)</tspan></text>
 <text x="370" y="252" xml:space="preserve"><tspan fill="#ffa657">Hobbies: </tspan><tspan fill="#484f58">.......................... </tspan><tspan fill="#c9d1d9">Agent Orchestration, Quant</tspan></text>
 <text x="370" y="294" xml:space="preserve"><tspan fill="#58a6ff">─ Contact </tspan><tspan fill="#484f58">────────────────────────────────────────────────────</tspan></text>

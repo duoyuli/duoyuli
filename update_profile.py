@@ -22,9 +22,9 @@ W = 62  # info column width in characters
 OS_INFO = "macOS"
 HOST = "Apple Silicon"
 KERNEL = "Software Engineer"
-IDE = "Claude Code, Codex, Zed, IDEA, CLion"
+IDE = "Claude Code, Codex, Zed, IDEA"
 
-LANG_PROG = "Java, Rust, Go, TypeScript, Python"
+LANG_PROG = "Java, Rust, Python, TypeScript"
 LANG_REAL = "Chinese (Primary), English (Little)"
 HOBBIES = "Agent Orchestration, Quant"
 
