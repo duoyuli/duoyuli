@@ -222,7 +222,10 @@ def render(mode, stats):
         rows = avatar.read().splitlines()
     out.append(f'<g transform="translate(20 80) scale(1.2)" font-size="10" font-weight="bold" fill="{p["art"]}" xml:space="preserve">')
     for i, row in enumerate(rows):
-        out.append(f'<text x="0" y="{9 + i * 10}" textLength="276" lengthAdjust="spacingAndGlyphs">{html.escape(row.ljust(46))}</text>')
+        # Position visible glyphs independently of whitespace handling in SVG viewers.
+        positions = " ".join(str(j * 6) for j, char in enumerate(row) if char != " ")
+        glyphs = html.escape(row.replace(" ", ""))
+        out.append(f'<text x="{positions}" y="{9 + i * 10}">{glyphs}</text>')
     out.append("</g>")
     for i, segs in enumerate(info_lines(stats)):
         if not segs:
