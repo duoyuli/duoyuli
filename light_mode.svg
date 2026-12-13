@@ -1,36 +1,76 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="870" height="520" viewBox="0 0 870 520" font-family="Consolas, Menlo, monospace" font-size="13px">
 <rect x="0.5" y="0.5" width="869" height="519" rx="10" fill="#ffffff" stroke="#d0d7de"/>
-<text x="25" y="42" fill="#57606a" xml:space="preserve">            .   ::.</text>
-<text x="25" y="58" fill="#57606a" xml:space="preserve">             :+*%%#*-</text>
-<text x="25" y="74" fill="#57606a" xml:space="preserve">            =%%%%%%%%*</text>
-<text x="25" y="90" fill="#57606a" xml:space="preserve">            %%%%%###%#+</text>
-<text x="25" y="106" fill="#57606a" xml:space="preserve">            %%%%%%%%%%#:</text>
-<text x="25" y="122" fill="#57606a" xml:space="preserve">         - +%%%%%%%%%%@.        ...::-==+-</text>
-<text x="25" y="138" fill="#57606a" xml:space="preserve">         - +@%%%%%#+##-:+******##########*</text>
-<text x="25" y="154" fill="#57606a" xml:space="preserve">         = +@%%%%+=-*= -#*##********#####+</text>
-<text x="25" y="170" fill="#57606a" xml:space="preserve">         . ==-*#-==.-  -#**####****######+</text>
-<text x="25" y="186" fill="#57606a" xml:space="preserve">         --=:--::--..  =%**####****######=</text>
-<text x="25" y="202" fill="#57606a" xml:space="preserve">.=+:.++-+*++++=::=-: . =#****##**#######%=</text>
-<text x="25" y="218" fill="#57606a" xml:space="preserve">:--.:-+++=====-..==  =-+%***############%-</text>
-<text x="25" y="234" fill="#57606a" xml:space="preserve">.::==+=--=---==-.    =+*%***####****####%-</text>
-<text x="25" y="250" fill="#57606a" xml:space="preserve"> :=+++=+=--=++--=--: =++%***###****#*####-</text>
-<text x="25" y="266" fill="#57606a" xml:space="preserve">.====-++===++==+=+==. +*################%-</text>
-<text x="25" y="282" fill="#57606a" xml:space="preserve">+***+++======+++*+--: .+==***#####*****#=.</text>
-<text x="25" y="298" fill="#57606a" xml:space="preserve">%%%%%%##++=+*+=+*===:. :::#*######***#-: .</text>
-<text x="25" y="314" fill="#57606a" xml:space="preserve">#%%%%%%%*#+=**+*+==+**+.-=#*##*###****----</text>
-<text x="25" y="330" fill="#57606a" xml:space="preserve">*%%%%%%%%%#+++*#*==*+=: -***######*##*===-</text>
-<text x="25" y="346" fill="#57606a" xml:space="preserve">*##%%%%%%##++*+**=*+-==-:=***#####**#+--=-</text>
-<text x="25" y="362" fill="#57606a" xml:space="preserve">+##%#%%%%%%+=+#**++--==----  :+######=::..</text>
-<text x="25" y="378" fill="#57606a" xml:space="preserve">=###%%%%%%%#++*##+++++=+*-.   +#***+*=--=.</text>
-<text x="25" y="394" fill="#57606a" xml:space="preserve">+#**%%%%%%%%+*#*##++*+=+++= .*-.=+-==-+++:</text>
-<text x="25" y="410" fill="#57606a" xml:space="preserve">=****#%%%%%%+++*%##**++++*+-=+:::    ..  .</text>
-<text x="25" y="426" fill="#57606a" xml:space="preserve">-****#%##%%%*+*#*#=******++*+</text>
-<text x="25" y="442" fill="#57606a" xml:space="preserve">.=++**###%%##****+:*@%%#**##:</text>
-<text x="25" y="458" fill="#57606a" xml:space="preserve"> -==+++**#%#%*+***=+#%%%###*-:..         =</text>
-<text x="25" y="474" fill="#57606a" xml:space="preserve">  :--:==+*###++==+***#**###%%#**++--:  =-</text>
+<g transform="translate(20 95) scale(0.5)" font-size="10" font-weight="bold" fill="#24292f" xml:space="preserve">
+<text x="0" y="9" textLength="660" lengthAdjust="spacingAndGlyphs">       ;.     :.              .                               .                      .                        </text>
+<text x="0" y="19" textLength="660" lengthAdjust="spacingAndGlyphs">     -x+- -M#x@. ;#*o. M@#o*:  ;. ....... .  ..    .     :..                      ..                          </text>
+<text x="0" y="29" textLength="660" lengthAdjust="spacingAndGlyphs">   : -@;;M@M@#@==o=M@@;###=*#o.  .....  . .. ..      .. .:              ..                                    </text>
+<text x="0" y="39" textLength="660" lengthAdjust="spacingAndGlyphs">  .@# x*x@;*@@@+xM+*M@@=+@xo   ......:  ..:.....  ... .  ;...                                         ...     </text>
+<text x="0" y="49" textLength="660" lengthAdjust="spacingAndGlyphs">.::xx@@x#o+@@@*=*:*o=x###@M#x       .. .-. ...  ..:. .. .:     .                                 ..   ..      </text>
+<text x="0" y="59" textLength="660" lengthAdjust="spacingAndGlyphs">;;.:;-:*@o@M=+#@@@@@##Mo: o*x: :@#*  ....  ... ..... ... :   ..        .                           ..      .  </text>
+<text x="0" y="69" textLength="660" lengthAdjust="spacingAndGlyphs">.--++*+@MM#.;:*#M@+##.;xxo@=#.+@@M#= .   ..   ...........=  .        .               .                  .     </text>
+<text x="0" y="79" textLength="660" lengthAdjust="spacingAndGlyphs">  .+++=@#M;o@@@##@+=-+*=.@=.; =-=*xo.  ...    ... .::.. .+                                       .            </text>
+<text x="0" y="89" textLength="660" lengthAdjust="spacingAndGlyphs">.+-=+=M@@-:@@#o#x@.  :#= ##*x@@-  -@.   .    .      ... .-                                         ..    .    </text>
+<text x="0" y="99" textLength="660" lengthAdjust="spacingAndGlyphs">.-++=oM@@o+@@x#@#*. .-x. M@o=@##+  -     . :-. .         ;                                                    </text>
+<text x="0" y="109" textLength="660" lengthAdjust="spacingAndGlyphs">    ..  .. :#;++;++=ox=:x@==o  @+     .x*.@@MoM#@+-:     :                                            .. .    </text>
+<text x="0" y="119" textLength="660" lengthAdjust="spacingAndGlyphs">x@@@@@MMxo==*;...    ..+@@o#:  o   ;=o=#@@@@@@@@@@@@#--  .                                               .    </text>
+<text x="0" y="129" textLength="660" lengthAdjust="spacingAndGlyphs">:+M##@@@@@@@@@@@@@@@@#*oM+#=     .*@@@@@@@@@@@@@MM@@@@@#+      .                                       ..     </text>
+<text x="0" y="139" textLength="660" lengthAdjust="spacingAndGlyphs">.*o=*==o*x#@@@#@@x**===x;+@o+.  o@@@@@@@@MM@@@@@@@@@MM@@#*.                                                   </text>
+<text x="0" y="149" textLength="660" lengthAdjust="spacingAndGlyphs">+o*o##MM@@x=oM@+.o#**=+;o#@M==.#@@@#M@@M@@M@M@@M@Mx@@M@@@@*                                                   </text>
+<text x="0" y="159" textLength="660" lengthAdjust="spacingAndGlyphs">*ooM@M#xoM-.+@@. @*@@x**@.;+M..@@@@@M@@M@@@@#@x#oM#@@@@Mx#Mx                                             .    </text>
+<text x="0" y="169" textLength="660" lengthAdjust="spacingAndGlyphs">:-*@@xx##@o*x##.:o.@#*.:#*  - o@@M@M@@@@@@@@M@@@@@@@@@@@@#@@x.                                                </text>
+<text x="0" y="179" textLength="660" lengthAdjust="spacingAndGlyphs">-@#@@x##xM=*#xx .=:@o=-;M.   =@@M@@M@M@@@@@@@@@@@@@@@@@@@@x#x.                                                </text>
+<text x="0" y="189" textLength="660" lengthAdjust="spacingAndGlyphs">:.=@-=##x#++Mo- -+-@**@@@x#  +@@@@#@@@@@M@@@@@@@M@@@@@@@@@@@M-                                                </text>
+<text x="0" y="199" textLength="660" lengthAdjust="spacingAndGlyphs"> -@=x @@M*=MMx: *+;@*+##-=-  *@@@@@@@@@@@@@@@@@@@@@@@@@@M@M@@-                                   ..::-++===*x.</text>
+<text x="0" y="209" textLength="660" lengthAdjust="spacingAndGlyphs">.* +;.@#@==@*o: =:=@o*  *; . =@@@@@@@@@@@@@@@@@@@@@@@M@M@@@@@.              ..;;+=ox####M@@@@@@@@@@@@@@@@@@@@;</text>
+<text x="0" y="219" textLength="660" lengthAdjust="spacingAndGlyphs">..+o-#x*#+*@=#  = *@+o .@    ;@@@@@@@@@@@@@@@@@@@@@=o@@M@M@@+ =o#M@@@@@@@@@@@@@@@@@@@@@@@@@@MMM#@@M##MxMo#o@@.</text>
+<text x="0" y="229" textLength="660" lengthAdjust="spacingAndGlyphs"> ;@@@.+ ;-*@*=  = o@-*:@@+.  ;@@@@@@@@@@@@@@@@@#@x+xo@@@M;:  *@@@@@@@@MM#M##M##xxxooxox######MM###x########@@.</text>
+<text x="0" y="239" textLength="660" lengthAdjust="spacingAndGlyphs">;:@@@++x=+@@-* .- @@** @# o: ;@@@@@@@@@@@@@@@*:oo.M-=@@* :.  =@*#xo#M##M#####oooo*oooxx@MMM@@@MM@@MM@@MM@@#@@ </text>
+<text x="0" y="249" textLength="660" lengthAdjust="spacingAndGlyphs">.*M@@@*..@@x*+ .-.@#-o .M*=  +@@@@@@@@@@@@@@*.x@;@= +@@.x@:  o@x#xx##MMMMM@#M@@@M@MM@M#####xx##@@@@@@@@@@@#@@ </text>
+<text x="0" y="259" textLength="660" lengthAdjust="spacingAndGlyphs">;@+@@:x#++@M@; +;-@#x# +@.   =@##@xoxM@@@@@*;=@@x.;.x@:.M    x@M###M#MM@@@@##@@@#M#MMx#x#MMM#M@@@@@@@@@@@@M@@ </text>
+<text x="0" y="269" textLength="660" lengthAdjust="spacingAndGlyphs">                       +x    Mo;+..:+@M@#=-;-+#M@..;+-:      x@M@M##xxx###@##@@@xMM#MM###MMM@@@@@@@@@M@M@@x@@ </text>
+<text x="0" y="279" textLength="660" lengthAdjust="spacingAndGlyphs">-x@@@@@@M@#xxMM##x*=*o +*   xx;;. .--*+:-;;;;+o==:;+-o-      #@M@Mx##MMMMM@##@M@#M#MMM#MMxxo##@@@@@@@@@@@@x@@ </text>
+<text x="0" y="289" textLength="660" lengthAdjust="spacingAndGlyphs">:=*+oxox#@M@MM@@@#xox=.x##xM#***=+*=*=;;;;--;=*-+:--:;;  .   #@@@@#xxMM@@@@MM@@@#MM###x#MMMM@@@M@@@M@@@@@@#@@ </text>
+<text x="0" y="299" textLength="660" lengthAdjust="spacingAndGlyphs">.:-==+#=-=*==*@@===--**xx#x**oooxo##oo==-;--;***=;-+:;.      @@xxxxooooooooxMM@@#M##xM##M@@@@@@M@@M@@@@@@@M@@ </text>
+<text x="0" y="309" textLength="660" lengthAdjust="spacingAndGlyphs">.*#oM@@ .; . :@o#x:;oxoo=x##MM#x*=ox**ox=++:;xo**+--:  =#==o @@MMMMxxx#@@@@@@M@@#MM#xM@MM@@@@@@@@@@@@@M@@@M@@ </text>
+<text x="0" y="319" textLength="660" lengthAdjust="spacingAndGlyphs"> .:-;:@- . . ;=-#*o##MM#@#xx*+=*ooxoox-    ;@@@#*==;   MM*o# @@@@@Mx#MM###M@@M@@M@@@@@@@@M@MM@MM@@@@@@@@@@M@@ </text>
+<text x="0" y="329" textLength="660" lengthAdjust="spacingAndGlyphs">:=*** M* ;*oo=*x*xxM###**-;-xoo#x+*o*; .:..:*-=M@o:  . oo;*+ @@M@@Mo##oo##MM@M@M####M#x######Mx#@@@@@@@@@@M@@ </text>
+<text x="0" y="339" textLength="660" lengthAdjust="spacingAndGlyphs">:*=-@ =#:=ox==xx*xx==-.;==oM*+-=-=o+*x@##x*:    :  . =;.=@+#=@@MM@Mx#xx###MM@M@@MMM#MM##M##M#M##########MM#@M </text>
+<text x="0" y="349" textLength="660" lengthAdjust="spacingAndGlyphs"> *+ox -#;ox;ooxoxo--*+=#o*=-*+==++=x#o+--    ..:;     x.+@+@.@@MM@Mx#xMMM@@M@M@@MMM##M##MM##M#MMM@##MM@@@M#@# </text>
+<text x="0" y="359" textLength="660" lengthAdjust="spacingAndGlyphs">     -*-oM-xxo#x*+*o*oxxo=+++==**o#o*+-*--oo#*#*;;;   :-#@@o @@MM@#x#x#MM@@M@M@@MM####M###M##MMMMMM@@@@M@M#@# </text>
+<text x="0" y="369" textLength="660" lengthAdjust="spacingAndGlyphs">.+-+xo+#o=#o=Mo++xoox#=+;-=**x=x#ooo=*+.=M#o+-;;*Mo#*.+ oxM@:M@M@@#x##xxoo#MMM@Mx#M###M#x#MxMM#xxx#M@@@@@M#@x </text>
+<text x="0" y="379" textLength="660" lengthAdjust="spacingAndGlyphs">=o*#x+@o+Mo=M*-+*###x*+*=+=*ooxMo*****-xx*o++=oM#;o#+ ;+ x@# @@M@@M#M##MM#M###MMMMMM#MMMMMMMMMMM@MMMxM@@@M#@* </text>
+<text x="0" y="389" textLength="660" lengthAdjust="spacingAndGlyphs">  =*+Mo;o#+Mo-**oMMx==*o==*ooox*xoooooxo=#*++Mxo*==+*=   ;@M.@@@#x#xM#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@o#MMM#M@* </text>
+<text x="0" y="399" textLength="660" lengthAdjust="spacingAndGlyphs"> .++M=;+*=o=;--*xxo-*==*xoo*o*+xo***#M**M=+oM@=o++-==#x   *@;@@@@@@@MM@o*oMMM@@@@@@@@@@@@######MM##@x@MM@@@@= </text>
+<text x="0" y="409" textLength="660" lengthAdjust="spacingAndGlyphs">@@@@@M@@@@@#@###xo++==-*xo=xx+oM==o##xxM*=x@#M-*+*+;;=xo*. =*;=*+-=.;@M##xM@MMMMMMMMMMMM@#x#oxM##x#@#@@@@--+  </text>
+<text x="0" y="419" textLength="660" lengthAdjust="spacingAndGlyphs">M@@@@MMMM@#xM@@MM@@@@@o**=x=-#x=+*x*=ox=oxM#xx;*=*xx   .-=. o==-;-;.*@#M#x#@M###########@x##xMMMM#@@-:##....;-</text>
+<text x="0" y="429" textLength="660" lengthAdjust="spacingAndGlyphs">@@@@@@@@@@@@@MM@@###x*=ox#:oMooxx@@++oxM##xooM-+oo=oM;      +x=++-;:@@x#x#M@Mx@M@MM@MM@@@x#x#MMMM#@@::-      .</text>
+<text x="0" y="439" textLength="660" lengthAdjust="spacingAndGlyphs">#@@@@@@@@@@@@@@@@@@@@*;x+@#=-=x###@#**#=x#x***+=o#+oo##Mxo+-. ==+o-;@@##x@@@@@###M##M@@@@x##xxx#M#@x-=+++++++-</text>
+<text x="0" y="449" textLength="660" lengthAdjust="spacingAndGlyphs">#@@@@@@@@@@@@@@@@@@@@@@x#@@--*o#xx@@x**x@#+o*oxo#**ooMM@@@@@M- .+o =@MM@@@@@@M##M#M@@@@@M#M###x#MM@*+***x###x*</text>
+<text x="0" y="459" textLength="660" lengthAdjust="spacingAndGlyphs">xxM@@@@@MM@@@@@@@@@@@@@MM@@@=ox#o*x@@oo@@M=#*x#*-o#@@xoMo+:-M- ###;@@=o*xxx@@MMMMMMM@@@@M###MMMM#@@+;-;;---;:.</text>
+<text x="0" y="469" textLength="660" lengthAdjust="spacingAndGlyphs">+M@@@@@@@@@@@@@@M@@@@@@@@@@@-xoo=+=#MMx#M@o**x-:=x@#=o#--*;    #@M@@@xMxx##@@MMMMMMM@@@@#xx##MMMM@M*oxoo**=*=-</text>
+<text x="0" y="479" textLength="660" lengthAdjust="spacingAndGlyphs">o*@@M@@@@@@@@@@@@@M@@@@@MM@@M*o#xxo=xxM#x@@x#x=xx@o*Mo-+*x=.     ..x@M#xM#M@MM###MM@@@@@##MMM@MM#@#=*oxoxxxxxo</text>
+<text x="0" y="489" textLength="660" lengthAdjust="spacingAndGlyphs">*@##@#x@@M@@@M@@@@@@@@@@@#M@@+ox##@#-M++#@@o=x=x#x#M++*oxo#@@@@++@M+-@@@@@@@@@@M@@M@@@@@xxxx#xx#M@o-++++=++===</text>
+<text x="0" y="499" textLength="660" lengthAdjust="spacingAndGlyphs">=#M@x#@@M@@@#@@@@@@@@@@M@M@@@x+=x#xM##Mx*x@@o*+#o##-=o*o*#o==-+##.:@=#@- -=:@@@@@@@@@@@@#M##MM#M@@+-+++===+++;</text>
+<text x="0" y="509" textLength="660" lengthAdjust="spacingAndGlyphs">:@M#@M@o@@MM@@@@@@@@@@@@@@@M@@-o+x#o@@@@M+M@-=M*x@-;=;-+==++.-*; : =@*       :x@@###x#MM@@@@@@@M@@;;+-::...;-;</text>
+<text x="0" y="519" textLength="660" lengthAdjust="spacingAndGlyphs">=#*M@@o@@#@@M@@@@@@@@@@@@@M@@@+**==+*#xM@@#@-o@*x+;o*=*o=ox**=:*M@x  .      . :.-@@@@MM#####@x=M@x-=*xxo+-::+;</text>
+<text x="0" y="529" textLength="660" lengthAdjust="spacingAndGlyphs">-x@@@x@@x@@M@@@@@@@@@@@@@@@@@@@+M#o=x*x#M@@@=+@ox-#@@@@MM#o**o@@x@-*.+.        +xxoxx####M@@@Mo@@*-o:.-+=o#x. </text>
+<text x="0" y="539" textLength="660" lengthAdjust="spacingAndGlyphs">;*x##@@#M#@@@@@M@@@@@@@@@@@M@@@*###M##xxM@@@M*o+x#@x*x=+=--=MM+#@-#.Mx .. .:-+x@@@@@@MMM@Mx=;+oM@+-oo-:;*#M*:.</text>
+<text x="0" y="549" textLength="660" lengthAdjust="spacingAndGlyphs">;#@@M#M#oM@@@@@@@@@@@M@@@@@@@@@x*o###@@@@###@@@x+*-;=o#@@=+xo*@M+#+*-o=  . =@@@#;:-+*oxo+--=x@Mo-.=xM@@@@@@#*.</text>
+<text x="0" y="559" textLength="660" lengthAdjust="spacingAndGlyphs">oMMMM#x###xMM@M@@@@@@#@@@@@@@@@@+#@MM@Mxox*M@@@MMo#@@@@M++*oMM++o=o@**-M ;.x@=       .-*ooo=**=*+-==****=---;:</text>
+<text x="0" y="569" textLength="660" lengthAdjust="spacingAndGlyphs">-*o#**@Mx@M#Mx@@@@@@@M@@@@@M@@@@==o*x#*=x@@@@##@@@M@M@=+#@@x=+*#+o@@=-x@ .+@@@@@@ox@@@x;..       ::;:.;-;=*o*=</text>
+<text x="0" y="579" textLength="660" lengthAdjust="spacingAndGlyphs">.=Mxx@@#@MMM#@@MM@@@@#M@@@@@@M@@o:x**+=#@@@@#x@@@ =@*;*#o*==o@@M-@@-==@o:+@@+..:+oo:      .     .+=;.         </text>
+<text x="0" y="589" textLength="660" lengthAdjust="spacingAndGlyphs">.#xx@xM#x@#oM@M@@@M#@MM@@@@@@@@@@-***#M@@@@xo@@@# @@xo*+oM@@@Mo+oM*x*x@+o@@+.:--.    .=-.     ..       .:.    </text>
+<text x="0" y="599" textLength="660" lengthAdjust="spacingAndGlyphs">=.o@-xMxo@xMM#@M@@M@@@x#@@@MM@@M@o*x@@@MMM#xM@@M  o@@@@@@xoxoxxM@M#+o@=o@@@=;:       ;.      ...   .  :-.:.   </text>
+<text x="0" y="609" textLength="660" lengthAdjust="spacingAndGlyphs"> *o.xxxoMx##M#o#@@@@@o#@@@@@@@Mx@@*@@xx#@*oMM#x-@ :@@@@@@@@#xooxxx*xM*o@@x:    =;.      .:.  .   ::      .   .</text>
+<text x="0" y="619" textLength="660" lengthAdjust="spacingAndGlyphs"> +.@*=oo*xoM#x#@x@@xoM@M@@@@M@@@@@oxxxMM*oMMoo..:*xM@@@@@@@@@@@Mxox#@@@M@+       ..-..     ...       .  .   +#</text>
+<text x="0" y="629" textLength="660" lengthAdjust="spacingAndGlyphs"> .x==+@==o#oxxMooMo*@#xxx@M@@M@@@@#o#Mo+xM#M@@@@::@=-@@@@@@@@@@@@@@@@@@@###MMMo=-.       .-+   ..         -x@@</text>
+<text x="0" y="639" textLength="660" lengthAdjust="spacingAndGlyphs"> .-x+o;+*x=xxo=+*@*MM*#M*@@M@#M@#@@-ox+@@M##MM#o*M@-.x@@@@@#M@M###x*+-*ox@@Mx#*oxM#o**=-.        . .;:  -x@@* </text>
+<text x="0" y="649" textLength="660" lengthAdjust="spacingAndGlyphs">  ;.+:oo*-x*=--xo*#**####@@#@M#@#x@+ooMM*+++=++o@@x#@@M@@MM##xxM#xoxM@@@@@@@@@@@##ooox#@M#xxo-.       .*@@x.  </text>
+<text x="0" y="659" textLength="660" lengthAdjust="spacingAndGlyphs">     +.;.*:;;.+-;*+.#*+o-*@#@M*@M*##+#*--;=**o#M#oM@##M#x####M@@@@@@@@@@@@@M#M#MM#@#xo*o*+=*xMM@#*=: =#@x     </text>
+</g>
 <text x="370" y="42" xml:space="preserve"><tspan fill="#0969da">duoyuli@github </tspan><tspan fill="#afb8c1">───────────────────────────────────────────────</tspan></text>
 <text x="370" y="84" xml:space="preserve"><tspan fill="#953800">OS: </tspan><tspan fill="#afb8c1">.................................................... </tspan><tspan fill="#24292f">macOS</tspan></text>
-<text x="370" y="105" xml:space="preserve"><tspan fill="#953800">Uptime: </tspan><tspan fill="#afb8c1">........................... </tspan><tspan fill="#24292f">10 years, 9 months, 2 days</tspan></text>
+<text x="370" y="105" xml:space="preserve"><tspan fill="#953800">Uptime: </tspan><tspan fill="#afb8c1">........................... </tspan><tspan fill="#24292f">10 years, 9 months, 3 days</tspan></text>
 <text x="370" y="126" xml:space="preserve"><tspan fill="#953800">Host: </tspan><tspan fill="#afb8c1">.......................................... </tspan><tspan fill="#24292f">Apple Silicon</tspan></text>
 <text x="370" y="147" xml:space="preserve"><tspan fill="#953800">Kernel: </tspan><tspan fill="#afb8c1">.................................... </tspan><tspan fill="#24292f">Software Engineer</tspan></text>
 <text x="370" y="168" xml:space="preserve"><tspan fill="#953800">IDE: </tspan><tspan fill="#afb8c1">.................... </tspan><tspan fill="#24292f">Claude Code, Codex, Zed, IDEA, CLion</tspan></text>
